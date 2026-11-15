@@ -10,6 +10,7 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "com.uriel.quientienemiscosas",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
@@ -29,6 +30,13 @@
         "expo-location",
         {
           "locationWhenInUsePermission": "Permite usar tu ubicación para guardar dónde prestaste cada objeto."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Permite usar la cámara para fotografiar el objeto prestado.",
+          "photosPermission": "Permite elegir una foto del objeto prestado."
         }
       ]
     ],
