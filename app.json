@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "QuienTieneMisCosas",
+    "slug": "QuienTieneMisCosas",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": [
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Permite usar tu ubicación para guardar dónde prestaste cada objeto."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "6e15ae7d-ecdf-4411-8b2f-05da13e13c53"
+      }
+    }
+  }
+}
