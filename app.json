@@ -38,6 +38,14 @@
           "cameraPermission": "Permite usar la cámara para fotografiar el objeto prestado.",
           "photosPermission": "Permite elegir una foto del objeto prestado."
         }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true
+          }
+        }
       ]
     ],
     "extra": {

@@ -8,9 +8,9 @@ import Constants from 'expo-constants';
 
 const PUERTO = 3000;
 
-// Si la app no encuentra el servidor (p. ej. usas --tunnel), escribe aquí la IP
-// de tu computadora que imprime el servidor al iniciar. Ejemplo: '192.168.1.50'
-const IP_MANUAL = '';
+// IP de tu computadora en la red Wi-Fi (la que imprime el servidor al iniciar).
+// Con el APK instalado es OBLIGATORIO llenarla. Si cambias de red, actualízala y recompila.
+const IP_MANUAL = '172.16.8.157';
 
 function obtenerHost() {
   if (IP_MANUAL) return IP_MANUAL;
